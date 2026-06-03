@@ -184,7 +184,7 @@ dynamic-workflows-presentation/
 
 ---
 
-*Created by **Alae Eddine** – KI Architekt · Claude Code Specialist · AI Automation Expert*
+*Created by **Alaeddine** – KI Architekt · Claude Code Specialist · AI Automation Expert*
 
 [![Claude Code](https://img.shields.io/badge/Built%20with-Claude%20Code-CC785C?style=flat)](https://claude.ai/code)
 [![Opus 4.8](https://img.shields.io/badge/Model-Opus%204.8-8B5CF6?style=flat)](https://anthropic.com)
